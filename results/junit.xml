@@ -1,0 +1,8 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="0" time="16.808142">
+<testsuite name="end-to-End_testing2.spec.ts" timestamp="2026-12-15T05:32:46.094Z" hostname="chromium" tests="2" failures="0" skipped="0" time="14.023" errors="0">
+<testcase name="E2E - Add to cart › E2E01 - add a single product, checkout, logout @regression" classname="end-to-End_testing2.spec.ts" time="7.018">
+</testcase>
+<testcase name="E2E - Add to cart › E2E02 - add multiple products, checkout, logout @regression" classname="end-to-End_testing2.spec.ts" time="7.005">
+</testcase>
+</testsuite>
+</testsuites>
